@@ -494,7 +494,7 @@ export default function App() {
           <button onClick={() => go('contact')}>{lang === 'en' ? 'Contact' : 'Kontak'}</button>
         </nav>
         <div className="nav-right">
-          <a className="nav-back" href="https://rezipn.github.io/porto-rezi/">{t.back}</a>
+          <a className="nav-back" href="https://rezipn.github.io/porto-rezi-ms/">{t.back}</a>
           <div className="lang" role="group" aria-label="Language">
             <button className={lang === 'en' ? 'on' : ''} onClick={() => setLang('en')}>EN</button>
             <button className={lang === 'id' ? 'on' : ''} onClick={() => setLang('id')}>ID</button>
@@ -581,7 +581,7 @@ export default function App() {
         <span className="footer-brand"><ZeerpLogo className="footer-logo" /><b>zeerp</b></span>
         <span>© 2026 Rezi Palifta Nadaredo</span>
         <span>{t.role}</span>
-        <a href="https://rezipn.github.io/porto-rezi/">{t.back}</a>
+        <a href="https://rezipn.github.io/porto-rezi-ms/">{t.back}</a>
       </footer>
     </>
   )
