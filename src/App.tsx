@@ -509,7 +509,7 @@ export default function App() {
           <h1 data-reveal>{t.heroA}<br /><em>{t.heroB}</em></h1>
           <p className="hero-sub" data-reveal>{t.heroSub}</p>
           <div className="hero-cta" data-reveal>
-            <button className="btn solid" onClick={() => go('showcase')}>{t.explore} ↓</button>
+            <a className="btn solid" href="https://rezipn.github.io/zeerp/login">{t.explore} ↗</a>
             <a className="btn ghost" href={WA} target="_blank" rel="noreferrer">{t.talk}</a>
           </div>
           <ul className="hero-meta" data-reveal>{t.heroMeta.map(m => <li key={m}>{m}</li>)}</ul>
